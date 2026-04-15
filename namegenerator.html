@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Name Generator</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #212529;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .generator {
+      background: antiquewhite;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 300px;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    #name {
+      font-size: 24px;
+      font-weight: bold;
+      margin: 20px 0;
+      color: #333;
+    }
+
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #472108;
+      color: white;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: #4338ca;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="generator">
+    <a href="index.html">Back To Home</a>
+    <h1>Name Generator</h1>
+    <div id="name">Click the button</div>
+    <button onclick="generateName()">Generate Name</button>
+  </div>
+
+  <script>
+    const names = [
+      "Olivia",
+      "Liam",
+      "Ava",
+      "Noah",
+      "Sophia",
+      "Elijah",
+      "Mia",
+      "Lucas",
+      "Isabella",
+      "Ethan",
+      "Delilah",
+      "Holden"
+    ];
+
+    function generateName() {
+      const randomIndex = Math.floor(Math.random() * names.length);
+      document.getElementById("name").textContent = names[randomIndex];
+    }
+  </script>
+
+</body>
+</html>
